@@ -1,0 +1,6 @@
+{
+  "name": "Zaxx Studio",
+  "description": "Cinematic multimedia production & creative services studio app with bilingual EN/AR support, interactive portfolio, and backend-ready project inquiry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
